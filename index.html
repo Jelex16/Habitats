@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Habitas - Armonía y diseño</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="web">
+        <div class="background-ellipses">
+            <div class="ellipse ellipse-left"></div>
+            <div class="ellipse ellipse-right"></div>
+        </div>
+
+        <header class="header">
+            <div class="logo-container">
+                <img src="assets/logo.png" alt="MR Logo" class="logo">
+            </div>
+
+            <nav class="nav-menu">
+                <a href="#" class="nav-link">Catalogo</a>
+                <a href="#" class="nav-link">Nosotros</a>
+                <a href="#" class="nav-link">FAQ</a>
+            </nav>
+
+            <div class="search-container">
+                <div class="search-icon">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path
+                            d="M15.7955 15.8111L21 21M18 10.5C18 14.6421 14.6421 18 10.5 18C6.35786 18 3 14.6421 3 10.5C3 6.35786 6.35786 3 10.5 3C14.6421 3 18 6.35786 18 10.5Z"
+                            stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                </div>
+                <input type="text" class="search-input" placeholder="Buscar">
+            </div>
+        </header>
+
+        <main class="main-content">
+            <div class="hero-text">
+                <h1>Armonía y diseño en<br>cada rincón</h1>
+            </div>
+
+            <div class="hero-image-container">
+                <img src="assets/image4.png" alt="Flower Pots Left" class="hero-pots pots-left">
+                <img src="assets/sofa.png" alt="Sofa" class="hero-sofa">
+                <img src="assets/image4.png" alt="Flower Pots Right" class="hero-pots pots-right">
+            </div>
+        </main>
+
+        <section class="chair-section">
+            <img src="assets/products-bg.png" alt="Background" class="chair-bg-image">
+            <div class="chair-content">
+                <p class="chair-description">
+                    ¿Cansado de espacios que no te dicen nada? En Habitas, no vendemos solo muebles; te ayudamos a crear
+                    el escenario perfecto para tu vida
+                </p>
+                <img src="assets/chair.png" alt="Chair" class="chair-image">
+            </div>
+        </section>
+
+        <section class="products-section">
+            <h2 class="products-title">Nuestros Productos</h2>
+            <div class="products-container">
+                <div class="product-card">
+                    <div class="product-image-wrapper">
+                        <img src="assets/sofa.png" alt="Sillón" class="product-img">
+                    </div>
+                    <div class="product-details">
+                        <div class="product-text">
+                            <h3 class="product-name">Sillón</h3>
+                            <p class="product-year">2024</p>
+                            <p class="product-id">#415253</p>
+                            <p class="product-price">$9000.00</p>
+                        </div>
+                        <button class="add-btn">+</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image-wrapper">
+                        <img src="assets/image4.png" alt="Maceta" class="product-img">
+                    </div>
+                    <div class="product-details">
+                        <div class="product-text">
+                            <h3 class="product-name">Maceta</h3>
+                            <p class="product-year">2024</p>
+                            <p class="product-id">#979012</p>
+                            <p class="product-price">$200.00</p>
+                        </div>
+                        <button class="add-btn">+</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image-wrapper">
+                        <img src="assets/image1.png" alt="Linterna" class="product-img">
+                    </div>
+                    <div class="product-details">
+                        <div class="product-text">
+                            <h3 class="product-name">Linterna</h3>
+                            <p class="product-year">2024</p>
+                            <p class="product-id">#567901</p>
+                            <p class="product-price">$1000.00</p>
+                        </div>
+                        <button class="add-btn">+</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image-wrapper">
+                        <img src="assets/product-1.png" alt="Mesa" class="product-img">
+                    </div>
+                    <div class="product-details">
+                        <div class="product-text">
+                            <h3 class="product-name">Mesa</h3>
+                            <p class="product-year">2024</p>
+                            <p class="product-id">#123567</p>
+                            <p class="product-price">$200.00</p>
+                        </div>
+                        <button class="add-btn">+</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="mascot-section">
+            <div class="checkerboard-border top"></div>
+
+            <div class="mascot-content">
+                <div class="mascot-container">
+                    <svg class="curved-text" viewBox="0 0 500 200">
+                        <path id="curve" d="M 50,150 A 200,200 0 0,1 450,150" fill="transparent" />
+                        <text width="500">
+                            <textPath xlink:href="#curve" startOffset="50%" text-anchor="middle">
+                                LA DECORACIÓN AL ALCANCE DE TUS MANOS
+                            </textPath>
+                        </text>
+                    </svg>
+                    <div class="mascot-image-wrapper">
+                        <img src="assets/mascota.png" alt="Mascota Habitas" class="mascot-img">
+                    </div>
+                </div>
+            </div>
+
+            <div class="checkerboard-border bottom"></div>
+        </section>
+
+        <footer class="footer">
+            <div class="footer-top">
+                <div class="footer-logo">
+                    <img src="assets/logo.png" alt="Habitas Logo" class="footer-logo-img">
+                </div>
+                <div class="footer-social">
+                    <a href="#" class="social-link">
+                        <div class="social-icon-bg">
+                            <img src="assets/facebook.svg" alt="Facebook" class="social-icon">
+                        </div>
+                    </a>
+                    <a href="#" class="social-link">
+                        <div class="social-icon-bg">
+                            <img src="assets/x.svg" alt="X" class="social-icon">
+                        </div>
+                    </a>
+                    <a href="#" class="social-link">
+                        <div class="social-icon-bg">
+                            <img src="assets/instagram.svg" alt="Instagram" class="social-icon">
+                        </div>
+                    </a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <nav class="footer-nav">
+                    <a href="#">Sobre nosotros</a>
+                    <a href="#">Soporte</a>
+                    <a href="#">Términos y Condiciones</a>
+                </nav>
+                <div class="footer-lang">
+                    <span>🌐 Español (Internacional)</span>
+                </div>
+            </div>
+        </footer>
+
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
